@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" fill="none">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#37c8ff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#176bff" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e2541" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#091a30" stop-opacity=".6"/>
+    </linearGradient>
+    <radialGradient id="node">
+      <stop offset="0" stop-color="#66cfff"/>
+      <stop offset="1" stop-color="#176bff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g stroke="url(#line)" stroke-width="1.2">
+    <path d="M60 640 L230 560 L410 610 L560 520 L700 590"/>
+    <path d="M230 560 L300 430 L470 380 L560 520"/>
+    <path d="M470 380 L640 300 L820 340 L980 250 L1180 300 L1380 210"/>
+    <path d="M820 340 L900 470 L1060 520 L1240 470 L1400 560"/>
+    <path d="M980 250 L1060 120 L1260 90"/>
+    <path d="M300 430 L180 330 L60 360"/>
+    <path d="M640 300 L600 160 L760 90"/>
+  </g>
+
+  <g fill="url(#node)">
+    <circle cx="230" cy="560" r="14"/><circle cx="410" cy="610" r="10"/><circle cx="560" cy="520" r="14"/>
+    <circle cx="300" cy="430" r="10"/><circle cx="470" cy="380" r="14"/><circle cx="640" cy="300" r="12"/>
+    <circle cx="820" cy="340" r="14"/><circle cx="980" cy="250" r="12"/><circle cx="1180" cy="300" r="14"/>
+    <circle cx="900" cy="470" r="10"/><circle cx="1060" cy="520" r="12"/><circle cx="1240" cy="470" r="10"/>
+    <circle cx="1060" cy="120" r="10"/><circle cx="180" cy="330" r="12"/><circle cx="600" cy="160" r="10"/>
+  </g>
+  <g fill="#9ddffb">
+    <circle cx="230" cy="560" r="2.5"/><circle cx="560" cy="520" r="2.5"/><circle cx="470" cy="380" r="2.5"/>
+    <circle cx="820" cy="340" r="2.5"/><circle cx="1180" cy="300" r="2.5"/><circle cx="1060" cy="520" r="2.5"/>
+    <circle cx="640" cy="300" r="2.5"/><circle cx="980" cy="250" r="2.5"/>
+  </g>
+
+  <g transform="translate(1110 610)">
+    <rect width="280" height="150" rx="14" fill="url(#win)" stroke="#37c8ff" stroke-opacity=".25"/>
+    <text x="20" y="32" font-family="monospace" font-size="13" fill="#46ca76" fill-opacity=".85">$ npm run deploy</text>
+    <text x="20" y="58" font-family="monospace" font-size="12" fill="#607894">✓ build completed</text>
+    <text x="20" y="80" font-family="monospace" font-size="12" fill="#607894">✓ tests passed (128)</text>
+    <text x="20" y="102" font-family="monospace" font-size="12" fill="#607894">✓ deployed to production</text>
+    <rect x="20" y="118" width="240" height="6" rx="3" fill="#132a47"/>
+    <rect x="20" y="118" width="240" height="6" rx="3" fill="#37c8ff" fill-opacity=".7"/>
+  </g>
+
+  <g transform="translate(700 40)" opacity=".8">
+    <rect width="230" height="96" rx="14" fill="url(#win)" stroke="#37c8ff" stroke-opacity=".2"/>
+    <path d="M20 70 L60 52 L95 60 L130 34 L165 44 L205 22" stroke="#37c8ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="20" y="16" width="60" height="6" rx="3" fill="#6fa9ff" fill-opacity=".5"/>
+  </g>
+
+  <g font-family="monospace" font-weight="700" fill="#50b3ff" fill-opacity=".1">
+    <text x="1210" y="230" font-size="110">&lt;/&gt;</text>
+    <text x="70" y="250" font-size="64">{ }</text>
+  </g>
+</svg>
